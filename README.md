@@ -177,8 +177,10 @@ The tool will generate `security_report.pdf` in the same directory.
 
 ## Tested On
 
-- `https://example.com` — Baseline test (all headers missing)
-- `https://google.com` — Real-world cookie security findings
+- https://example.com — Baseline test (all headers missing)
+- https://hackazon.trackflaw.com — Vulnerable test site; 
+  9 findings detected (3 High, 3 Medium, 3 Low), Score: 10/100
+- https://google.com — Real-world cookie security findings
 
 ---
 
